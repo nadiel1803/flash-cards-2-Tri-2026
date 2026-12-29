@@ -1,1 +1,13 @@
-# Flash Cards 2°Tri - 2026
+# Flashcards interativos ↗
+
+Flashcards interativos para estudos, com navegação simples e foco em revisão.
+
+## Sobre
+
+Projeto secundário do GitHub de **Daniel Almeida**, designer e desenvolvedor web em Maringá/PR e fundador da **atalaia**.
+
+## Links
+
+- Portfólio atual: https://daniel-almeida-portfolio.vercel.app
+- Instagram pessoal: https://www.instagram.com/danielalmeida.dev
+- atalaia: https://estudioatalaia.vercel.app
